@@ -1,0 +1,56 @@
+#container{
+    text-align: center;
+    margin-top: 10%;
+    background-color: beige;
+    margin-left: 25%;
+    margin-right: 25%;
+    border-radius: 20px;
+    box-shadow: 0 0 10px;
+
+}
+
+#title{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-bottom: 1px solid black;
+    margin: 15px;
+}
+
+#nome{
+    width: 50%;
+    height: 20px;
+    margin-top: 5px;
+    margin: 2%;
+    border-radius: 9px;
+
+}
+
+#altura{
+     width: 50%;
+    height: 20px;
+    margin-top: 5px;
+    margin: 2%;
+    border-radius: 9px;
+}
+
+#peso{
+     width: 50%;
+    height: 20px;
+    margin-top: 5px;
+    margin: 2%;
+    border-radius: 9px;
+}
+
+#calcular{
+    border-radius: 8px;
+    width: 25%;
+    height: 50px;
+    margin-top: 5%;
+    font-weight: bold;
+    border-style: none;
+    background-color: darkgrey;
+}
+
+#resultado{
+    margin-top: 10%;
+    ;
+}
